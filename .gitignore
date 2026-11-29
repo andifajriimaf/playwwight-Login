@@ -6,3 +6,7 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+
+# Laporan evidence hasil generate (terbentuk ulang setiap run)
+Laporan-Evidence-*.xlsx
